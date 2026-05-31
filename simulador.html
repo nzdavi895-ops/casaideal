@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>🏠 Clima House - Simulador de Energia</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body class="simulador">
+
+  <header class="topo">
+    <h1>🏠 Clima House Simulator</h1>
+    <p>Construa sua casa e veja consumo de energia, conforto e clima em tempo real ⚡🌡️</p>
+  </header>
+
+  <main class="container">
+
+    <section class="painel">
+      <h2>⚙️ Construção da Casa</h2>
+
+<label>🌡️ Temperatura externa (°C)</label>
+<input type="number" id="tempExterna" value="38" placeholder="Ex: 40">
+
+      <label>⏰ Período do dia</label>
+      <select id="periodoDia" onchange="simular()">
+        <option value="dia" selected>Dia ☀️</option>
+        <option value="noite">Noite 🌙</option>
+      </select>
+
+      <label>🏠 Tipo de telhado</label>
+      <select id="telhadoTipo">
+        <option value="ceramica">Cerâmica</option>
+        <option value="metal">Metal (quente)</option>
+        <option value="verde">Telhado verde 🌱</option>
+        <option value="concreto">Concreto</option>
+      </select>
+
+      <label>🧱 Material da casa</label>
+      <select id="material">
+        <option value="concreto">Concreto</option>
+        <option value="tijolo">Tijolo</option>
+        <option value="madeira">Madeira (econômico)</option>
+      </select>
+
+      <label>🎨 Cor da casa</label>
+      <input type="color" id="corCasa" value="#f5deb3">
+
+      <label>🪟 Quantidade de janelas</label>
+      <input type="range" id="janelas" min="1" max="8" value="2">
+
+      <label>🛡️ Isolamento térmico</label>
+      <select id="isolamento">
+        <option value="baixo">Baixo</option>
+        <option value="medio" selected>Médio</option>
+        <option value="alto">Alto (conforto)</option>
+      </select>
+
+      <label>🌳 Árvores ao redor</label>
+      <input type="range" id="arvores" min="0" max="10" value="3">
+
+      <hr>
+
+      <h3>⚡ Equipamentos</h3>
+
+      <label>❄️ Ar-condicionado</label>
+      <select id="ac">
+        <option value="0">Não tem</option>
+        <option value="3">Fraco</option>
+        <option value="6">Médio</option>
+        <option value="10">Forte</option>
+      </select>
+
+      <label>🌀 Ventilador</label>
+      <select id="ventilador">
+        <option value="0">Não tem</option>
+        <option value="1">1 unidade</option>
+        <option value="2">2 unidades</option>
+        <option value="4">Casa cheia de ventiladores</option>
+      </select>
+
+      <label>💡 Lâmpadas ligadas</label>
+      <input type="range" id="lampadas" min="0" max="20" value="5">
+
+      <button onclick="simular()">🔍 Simular Casa</button>
+      <a href="index.html" class="voltar">⬅ Voltar</a>
+    </section>
+
+    <section class="mundo">
+      <div class="cena" id="cena">
+        
+        <div class="ceu">
+          <div class="sol">☀️</div>
+          <div class="nuvem" style="top:40px; left:30px;">☁️</div>
+          <div class="nuvem" style="top:80px; left:220px;">☁️</div>
+        </div>
+
+        <div class="container-arvores" id="containerArvores">
+          <div class="arvore"></div>
+          <div class="arvore"></div>
+          <div class="arvore"></div>
+          <div class="arvore"></div>
+          <div class="arvore"></div>
+          <div class="arvore"></div>
+          <div class="arvore"></div>
+          <div class="arvore"></div>
+          <div class="arvore"></div>
+          <div class="arvore"></div>
+        </div>
+
+        <div class="casa">
+          <div class="telhado"></div>
+          <div class="parede">
+            <div class="janela esquerda"></div>
+            <div class="janela direita"></div>
+            <div class="porta"></div>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="resultado" id="resultado">
+        <div id="resultadoTexto">📊 Clique em simular para ver consumo e conforto</div>
+        <div style="background: #e6eedf; border-radius: 10px; width: 100%; height: 12px; margin-top: 12px; overflow: hidden; display: none;" id="containerBarra">
+          <div id="barraEficiencia" style="width: 0%; height: 100%; transition: width 0.4s ease, background-color 0.4s ease;"></div>
+        </div>
+      </div>
+
+      <div class="ia" id="iaBox">
+        <div class="ia-header">
+          🤖 CLIMA AI - Sistema Inteligente
+        </div>
+        <div class="ia-dicas" id="iaDicas">
+          💡 As recomendações ecológicas e análise de gastos aparecerão aqui.
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,732 @@
+/* ==========================
+   CONFIGURAÇÕES GERAIS
+========================== */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:'Segoe UI', sans-serif;
+    background:#f4fff4;
+    color:#333;
+    overflow-x:hidden;
+}
+
+/* ==========================
+   HERO
+========================== */
+.hero{
+    min-height:100vh;
+    background: linear-gradient(180deg, #87CEEB 0%, #d9ffd9 50%, #b8f5b8 100%);
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    padding:40px;
+    position:relative;
+    overflow:hidden;
+}
+
+/* ==========================
+   SOL (HERO)
+========================== */
+.sol-hero {
+    font-size:100px;
+    margin-bottom:20px;
+    animation:girarSol 20s linear infinite;
+}
+
+@keyframes girarSol{
+    from{ transform:rotate(0deg); }
+    to{ transform:rotate(360deg); }
+}
+
+/* ==========================
+   NUVENS (HERO)
+========================== */
+.nuvem-hero {
+    position:absolute;
+    font-size:60px;
+    opacity:.8;
+}
+
+.nuvem1{
+    top:15%;
+    left:-100px;
+    animation:moverNuvem 25s linear infinite;
+}
+
+.nuvem2{
+    top:30%;
+    left:-300px;
+    animation:moverNuvem 35s linear infinite;
+}
+
+@keyframes moverNuvem{
+    from{ transform:translateX(0); }
+    to{ transform:translateX(150vw); }
+}
+
+/* ==========================
+   BADGE
+========================== */
+.badge{
+    display:inline-block;
+    background:white;
+    color:#2E8B57;
+    padding:10px 20px;
+    border-radius:30px;
+    font-weight:bold;
+    margin-bottom:25px;
+    box-shadow: 0 5px 15px rgba(0,0,0,.1);
+}
+
+/* ==========================
+   TEXTO PRINCIPAL
+========================== */
+.hero-content{
+    max-width:900px;
+}
+
+.hero-content h1{
+    font-size:5rem;
+    color:#1e5631;
+    margin-bottom:20px;
+}
+
+.subtitulo{
+    font-size:1.3rem;
+    line-height:1.7;
+    margin-bottom:35px;
+    color:#2c3e50;
+}
+
+/* ==========================
+   BOTÕES
+========================== */
+.hero-botoes{
+    display:flex;
+    justify-content:center;
+    gap:15px;
+    flex-wrap:wrap;
+}
+
+.btn-comecar{
+    background:#2E8B57;
+    color:white;
+    border:none;
+    padding:18px 40px;
+    border-radius:50px;
+    font-size:1.1rem;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.btn-comecar:hover{
+    transform:translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0,0,0,.2);
+}
+
+.btn-secundario{
+    background:white;
+    color:#2E8B57;
+    border:2px solid #2E8B57;
+    padding:18px 40px;
+    border-radius:50px;
+    font-size:1.1rem;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.btn-secundario:hover{
+    background:#2E8B57;
+    color:white;
+    transform:translateY(-5px);
+}
+
+/* ==========================
+   CARDS
+========================== */
+.cards-info{
+    margin-top:60px;
+    display:flex;
+    gap:20px;
+    flex-wrap:wrap;
+    justify-content:center;
+}
+
+.mini-card{
+    width:260px;
+    background:white;
+    padding:25px;
+    border-radius:20px;
+    box-shadow: 0 10px 25px rgba(0,0,0,.08);
+    transition:.3s;
+}
+
+.mini-card:hover{
+    transform:translateY(-10px);
+}
+
+.mini-card span{
+    font-size:45px;
+}
+
+.mini-card h3{
+    margin:10px 0;
+    color:#2E8B57;
+}
+
+/* ==========================
+   ESTATÍSTICAS
+========================== */
+.estatisticas{
+    margin-top:60px;
+    display:flex;
+    justify-content:center;
+    gap:25px;
+    flex-wrap:wrap;
+}
+
+.numero{
+    background:white;
+    min-width:220px;
+    padding:25px;
+    border-radius:20px;
+    box-shadow: 0 10px 25px rgba(0,0,0,.08);
+    transition:.3s;
+}
+
+.numero:hover{
+    transform:translateY(-10px);
+}
+
+.numero h2{
+    color:#2E8B57;
+    font-size:2.5rem;
+    margin-bottom:10px;
+}
+
+.numero p{
+    color:#555;
+}
+
+/* ==========================
+   SETA
+========================== */
+.seta{
+    font-size:45px;
+    margin-top:40px;
+    animation:sobeDesce 1.5s infinite;
+}
+
+@keyframes sobeDesce{
+    0%{ transform:translateY(0); }
+    50%{ transform:translateY(10px); }
+    100%{ transform:translateY(0); }
+}
+
+/* ==========================
+   PÁGINA PROBLEMA
+========================== */
+.problema-page{
+    min-height:100vh;
+    padding:80px 10%;
+    background: linear-gradient(180deg, #ffffff, #f3fff3);
+}
+
+.problema-topo{
+    text-align:center;
+    max-width:900px;
+    margin:auto;
+}
+
+.badge-problema{
+    display:inline-block;
+    background:#fff0e0;
+    color:#ff6b00;
+    padding:10px 20px;
+    border-radius:30px;
+    font-weight:bold;
+    margin-bottom:20px;
+}
+
+.problema-topo h1{
+    font-size:3rem;
+    color:#1e5631;
+    margin-bottom:20px;
+}
+
+.problema-topo p{
+    font-size:1.2rem;
+    color:#555;
+    line-height:1.8;
+}
+
+.problema-grid{
+    margin-top:60px;
+    display:grid;
+    grid-template-columns: repeat(auto-fit,minmax(250px,1fr));
+    gap:25px;
+}
+
+.problema-card{
+    background:white;
+    padding:30px;
+    border-radius:20px;
+    text-align:center;
+    box-shadow: 0 10px 25px rgba(0,0,0,.08);
+    transition:.3s;
+}
+
+.problema-card:hover{
+    transform:translateY(-10px);
+}
+
+.icone-problema{
+    font-size:60px;
+    margin-bottom:15px;
+}
+
+.problema-card h2{
+    color:#2E8B57;
+    margin-bottom:15px;
+}
+
+.curiosidade{
+    margin-top:60px;
+    background:white;
+    padding:35px;
+    border-radius:20px;
+    text-align:center;
+    box-shadow: 0 10px 25px rgba(0,0,0,.08);
+}
+
+.curiosidade h2{
+    color:#ff6b00;
+    margin-bottom:15px;
+}
+
+.botoes-problema{
+    margin-top:50px;
+    display:flex;
+    justify-content:center;
+    gap:20px;
+    flex-wrap:wrap;
+}
+
+.btn-voltar,
+.btn-avancar{
+    text-decoration:none;
+    padding:15px 35px;
+    border-radius:50px;
+    font-weight:bold;
+    transition:.3s;
+}
+
+.btn-voltar{
+    background:#ddd;
+    color:#333;
+}
+
+.btn-avancar{
+    background:#2E8B57;
+    color:white;
+}
+
+.btn-voltar:hover,
+.btn-avancar:hover{
+    transform:translateY(-5px);
+}
+
+/* ==========================
+   SIMULADOR - BASE GERAL
+========================== */
+.simulador{
+  font-family: 'Poppins', 'Segoe UI', sans-serif;
+  background: linear-gradient(180deg, #e2ffd5, #f0f7ff);
+  min-height: 100vh;
+  color:#222;
+}
+
+.topo{
+  text-align:center;
+  padding:30px 10px 15px;
+}
+
+.topo h1{
+  font-size:2.4rem;
+  color:#1e5631;
+}
+
+.topo p{
+  color:#555;
+  font-size:1rem;
+}
+
+.container{
+  display:flex;
+  justify-content:center;
+  align-items: flex-start;
+  gap:30px;
+  flex-wrap:wrap;
+  padding:20px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* ==========================
+   PAINEL DE CONTROLE
+========================== */
+.painel{
+  width:340px;
+  background: rgba(255, 255, 255, 0.96);
+  border-radius:20px;
+  padding:22px;
+  box-shadow:0 15px 35px rgba(0,0,0,0.08);
+  display:flex;
+  flex-direction:column;
+  gap:8px;
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255,255,255,0.5);
+}
+
+.painel h2{
+  color:#2E8B57;
+  font-size: 1.4rem;
+  margin-bottom:5px;
+}
+
+.painel h3{
+  margin-top:12px;
+  color:#1e5631;
+  font-size: 1.2rem;
+}
+
+.painel label{
+  font-size:0.85rem;
+  font-weight:600;
+  margin-top:6px;
+  color: #444;
+}
+
+.painel input,
+.painel select{
+  padding:9px;
+  border-radius:10px;
+  border:1px solid #d1dcd5;
+  outline:none;
+  font-family: inherit;
+  transition:0.2s;
+  background: #fcfdfc;
+}
+
+.painel input[type="color"] {
+  padding: 2px;
+  height: 38px;
+  cursor: pointer;
+}
+
+.painel input:focus,
+.painel select:focus{
+  border-color:#2E8B57;
+  box-shadow:0 0 6px rgba(46,139,87,0.25);
+  background: #fff;
+}
+
+.painel hr {
+  border: 0;
+  height: 1px;
+  background: #e2ebd5;
+  margin: 12px 0 4px;
+}
+
+.painel button{
+  margin-top:15px;
+  padding:14px;
+  border:none;
+  border-radius:12px;
+  background: linear-gradient(135deg, #2E8B57, #1f6b43);
+  color:white;
+  font-weight:bold;
+  font-size: 1rem;
+  cursor:pointer;
+  transition:0.3s;
+  box-shadow: 0 4px 12px rgba(46,139,87,0.2);
+}
+
+.painel button:hover{
+  transform:translateY(-2px);
+  box-shadow: 0 6px 15px rgba(46,139,87,0.3);
+}
+
+.voltar{
+  text-align:center;
+  margin-top:10px;
+  text-decoration:none;
+  color:#666;
+  font-size: 0.9rem;
+  font-weight: 500;
+}
+.voltar:hover { color: #2E8B57; }
+
+/* ==========================
+   CENA CENTRAL DO MUNDO
+========================== */
+.mundo{
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  gap: 15px;
+}
+
+.cena{
+  width: 100%; /* Agora se adapta ao tamanho da tela do celular */
+  max-width: 420px; /* Impede que fique gigante em monitores grandes */
+  height:360px;
+  position:relative;
+  border-radius:24px;
+  overflow:hidden;
+  box-shadow:0 20px 45px rgba(13, 53, 29, 0.15);
+  /* Degradê dinâmico do céu para o chão natural */
+  background: linear-gradient(to bottom, #7cd1ff 0%, #bceeff 55%, #a1db97 55%, #76cc68 100%);
+}
+
+/* Elementos Atmosféricos */
+.sol{
+  position:absolute;
+  top:22px;
+  right:25px;
+  font-size:55px;
+  filter: drop-shadow(0 0 20px rgba(255, 220, 50, 0.8));
+  z-index: 1;
+}
+
+.nuvem{
+  position:absolute;
+  font-size:40px;
+  opacity:0.85;
+  animation: float 12s infinite ease-in-out;
+  z-index: 1;
+}
+
+@keyframes float{
+  0%{ transform: translateX(0) translateY(0); }
+  50%{ transform: translateX(15px) translateY(-5px); }
+  100%{ transform: translateX(0) translateY(0); }
+}
+
+/* ==========================
+   ÁRVORES INTEGRADAS (DINÂMICAS)
+========================== */
+/* Container flexível posicionado exatamente na linha do horizonte */
+.container-arvores {
+  position: absolute;
+  bottom: 145px;
+  width: 100%;
+  height: 70px;
+  display: flex;
+  justify-content: space-between;
+  padding: 0 15px;
+  pointer-events: none;
+  z-index: 2;
+}
+
+.arvore{
+  width: 32px;
+  height: 65px;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  transition: opacity 0.4s ease, transform 0.4s ease;
+  opacity: 0; /* Controlado visualmente pelo Script com base no slider */
+  transform: scale(0.7);
+}
+
+/* Estado ativo injetado pelo JavaScript */
+.arvore.ativa {
+  opacity: 1;
+  transform: scale(1);
+}
+
+/* Copa da árvore em vetor CSS limpo */
+.arvore::before {
+  content: '🌳';
+  font-size: 42px;
+  line-height: 1;
+  position: absolute;
+  top: -10px;
+}
+
+/* ==========================
+   A CASA REPROJETADA
+========================== */
+.casa{
+  position:absolute;
+  bottom: 30px;
+  left:50%;
+  transform:translateX(-50%);
+  z-index: 3;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* Telhado feito via clip-path para aceitar background completo (imagens/degradês) */
+.telhado{
+  width: 220px;
+  height: 75px;
+  background: #8b2500;
+  clip-path: polygon(50% 0%, 0% 100%, 100% 100%);
+  transition: background 0.4s ease;
+  margin-bottom: -2px; /* Remove frestas entre telhado e parede */
+  box-shadow: inset 0 -10px 15px rgba(0,0,0,0.15);
+}
+
+/* Estrutura Principal da Parede */
+.parede{
+  width:190px;
+  height:140px;
+  background:#f5deb3;
+  border-radius: 0 0 12px 12px;
+  position:relative;
+  transition: background 0.4s ease;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.15), inset 0 20px 20px rgba(255,255,255,0.2);
+  border: 1px solid rgba(0,0,0,0.05);
+}
+
+/* Janelas Modernas e Espelhadas */
+.janela{
+  width:38px;
+  height:48px;
+  background: linear-gradient(135deg, #aaddff, #ecf7ff);
+  border: 3px solid #ffffff;
+  position:absolute;
+  top:30px;
+  border-radius: 8px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.15), inset 0 0 8px rgba(0,150,255,0.2);
+  overflow: hidden;
+}
+
+/* Linha interna de reflexo do vidro */
+.janela::after {
+  content: '';
+  position: absolute;
+  top: 0; left: 0; width: 100%; height: 100%;
+  background: linear-gradient(45deg, transparent 45%, rgba(255,255,255,0.6) 50%, transparent 55%);
+}
+
+.janela.esquerda{ left:22px; }
+.janela.direita{ right:22px; }
+
+/* Porta de Madeira Maciça */
+.porta{
+  width:44px;
+  height:75px;
+  background: linear-gradient(to right, #73390f, #54290a);
+  position:absolute;
+  bottom:0;
+  left:50%;
+  transform:translateX(-50%);
+  border-radius: 6px 6px 0 0;
+  box-shadow: 0 -2px 8px rgba(0,0,0,0.2);
+  border-left: 1px solid rgba(255,255,255,0.1);
+}
+
+/* Maçaneta */
+.porta::after {
+  content: '';
+  position: absolute;
+  top: 50%;
+  right: 6px;
+  width: 5px;
+  height: 5px;
+  background: #ffcc00;
+  border-radius: 50%;
+  box-shadow: 0 1px 2px rgba(0,0,0,0.3);
+}
+
+/* ==========================
+   RESULTADO E STATUS
+========================== */
+.resultado{
+  width:420px;
+  background: white;
+  padding:16px;
+  border-radius:18px;
+  box-shadow: 0 10px 25px rgba(13, 53, 29, 0.06);
+  text-align:left;
+  font-weight:500;
+  font-size: 0.95rem;
+  line-height: 1.6;
+  border: 1px solid #e6eedf;
+}
+
+.resultado b {
+  color: #1e5631;
+}
+
+/* ==========================
+   PAINEL DA IA MODERNO
+========================== */
+.ia{
+  width:420px;
+  background: linear-gradient(135deg, #0a2f22, #0f4431);
+  color: #e6f7ee; 
+  padding:18px;
+  border-radius:20px;
+  box-shadow: 0 15px 35px rgba(10, 47, 34, 0.25);
+  text-shadow: 0 0 6px rgba(0,255,120,0.1);
+  transition: all 0.4s cubic-bezier(0.25, 0.8, 0.25, 1);
+}
+
+.ia-header{
+  font-weight:700;
+  font-size:1rem;
+  margin-bottom:10px;
+  color: #5effa4;
+  letter-spacing: 0.5px;
+  border-bottom: 1px solid rgba(94, 255, 164, 0.2);
+  padding-bottom: 6px;
+}
+
+.ia-dicas ul{
+  margin-top:8px;
+  padding-left:16px;
+}
+
+.ia-dicas li{
+  margin-bottom:8px;
+  font-size:0.88rem;
+  color: #c2eed5;
+  line-height: 1.4;
+  list-style-type: none;
+  position: relative;
+}
+
+.ia-dicas li::before {
+  content: '💡';
+  position: absolute;
+  left: -20px;
+  top: 0;
+}
+
+/* RESPONSIVIDADE DO SIMULADOR */
+@media(max-width:840px){
+  .container {
+    flex-direction: column;
+    align-items: center;
+  }
+  .painel, .cena, .resultado, .ia {
+    width: 100%;
+    max-width: 420px;
+  }
+}
